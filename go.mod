@@ -12,7 +12,7 @@ tool (
 
 require (
 	golang.org/x/net v0.63.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 )
 
 require (
